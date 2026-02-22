@@ -1,0 +1,16 @@
+{
+  "name": "ocr-service",
+  "version": "1.0.0",
+  "description": "OCR service for invoice processing",
+  "scripts": {
+    "dev": "bun --hot index.ts"
+  },
+  "dependencies": {
+    "tesseract.js": "^5.0.0",
+    "pdf-parse": "^1.1.1",
+    "sharp": "^0.33.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
